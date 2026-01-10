@@ -1,0 +1,39 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/ControlTable/ControlTable.uss?fileID=7433441132597879392&amp;guid=6bd03b0b6168cde48bd141c9923698b6&amp;type=3#ControlTable" />
+    <ui:VisualElement name="MainScreen" style="flex-grow: 1; background-color: rgb(21, 29, 38); height: 745px;">
+        <ui:Label tabindex="-1" text="BUILDING CONTROL SYSTEM v1.0" parse-escape-sequences="true" display-tooltip-when-elided="true" class="header-title" />
+        <ui:Label tabindex="-1" text="[OVERALL STATUS: ALL OK]" parse-escape-sequences="true" display-tooltip-when-elided="true" name="OverallStatus" class="status-bar" />
+        <ui:VisualElement class="main-row" style="flex-grow: 1;">
+            <ui:VisualElement name="RoomSelect" class="room-select-panel" style="flex-grow: 1; height: 274px;">
+                <ui:Label tabindex="-1" text="ROOM SELECT" parse-escape-sequences="true" display-tooltip-when-elided="true" class="panel-title" style="-unity-font-style: bold;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="SelectedRoom" class="selected-room-panel" style="flex-grow: 1; height: 426px;">
+                <ui:Label tabindex="-1" text="SELECT A ROOM" parse-escape-sequences="true" display-tooltip-when-elided="true" name="SelectedRoomLabel" style="color: rgb(255, 255, 255); font-size: 16px; -unity-font-style: bold;" />
+                <ui:VisualElement name="TempControls" class="control-group" style="flex-grow: 1;">
+                    <ui:Label tabindex="-1" text="Temp:" parse-escape-sequences="true" display-tooltip-when-elided="true" class="control-label" style="color: rgb(255, 255, 255);" />
+                    <ui:Label tabindex="-1" text="22.0°C" parse-escape-sequences="true" display-tooltip-when-elided="true" name="TempValue" class="control-value" />
+                    <ui:Button text="-1°" parse-escape-sequences="true" display-tooltip-when-elided="true" name="TempMinusBtn" class="small-btn" style="background-color: rgb(255, 50, 177); font-size: 16px; -unity-font-style: bold;" />
+                    <ui:Slider high-value="35" name="TempSlider" low-value="15" class="control-slider" />
+                    <ui:Button text="+1°" parse-escape-sequences="true" display-tooltip-when-elided="true" name="TempPlusBtn" class="small-btn" style="background-color: rgb(255, 50, 177); font-size: 16px; -unity-font-style: bold;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="PowerControls" class="control-group" style="flex-grow: 1;">
+                    <ui:Label tabindex="-1" text="Power:" parse-escape-sequences="true" display-tooltip-when-elided="true" class="control-label" style="color: rgb(255, 255, 255);" />
+                    <ui:Label tabindex="-1" text="5.2kW" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PowerValue" class="control-value" />
+                    <ui:Button text="-10%" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PowerMinusBtn" class="small-btn" style="background-color: rgb(124, 0, 190); font-size: 16px; -unity-font-style: bold;" />
+                    <ui:Slider high-value="35" name="PowerSlider" low-value="15" class="control-slider" />
+                    <ui:Button text="+10%" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PowerPlusBtn" class="small-btn" style="background-color: rgb(124, 0, 190); font-size: 16px; -unity-font-style: bold;" />
+                </ui:VisualElement>
+                <ui:Label tabindex="-1" text="OK" parse-escape-sequences="true" display-tooltip-when-elided="true" name="StatusValue" class="status-value" style="color: rgb(253, 253, 253); -unity-text-align: upper-center;" />
+                <ui:Button text="EMERGENCY SHUTDOWN" parse-escape-sequences="true" display-tooltip-when-elided="true" name="EmergencyButton" class="emergency-btn" style="background-color: rgb(0, 0, 0);" />
+                <ui:Toggle label="AUTO MODE" name="AutoButton" style="color: rgb(255, 255, 255); flex-direction: row-reverse; flex-grow: 0; flex-shrink: 0; justify-content: flex-start; align-self: flex-start;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="Global" class="global-panel" style="flex-grow: 1; align-self: center;">
+                <ui:Label tabindex="-1" text="GLOBAL" parse-escape-sequences="true" display-tooltip-when-elided="true" class="panel-title" style="color: rgb(255, 255, 255); -unity-font-style: bold;" />
+                <ui:Button text="LIGHTS ON" parse-escape-sequences="true" display-tooltip-when-elided="true" name="LightsButton" class="global-btn" style="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-font-style: bold;" />
+                <ui:Button text="MASTER OFF" parse-escape-sequences="true" display-tooltip-when-elided="true" name="MasterButton" class="global-btn" style="background-color: rgb(82, 82, 82); -unity-font-style: bold; color: rgb(255, 255, 255); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                <ui:Button text="Alerts (0)" parse-escape-sequences="true" display-tooltip-when-elided="true" name="AlertsButton" class="global-btn" style="background-color: rgb(147, 48, 20); color: rgb(255, 255, 255); -unity-font-style: bold; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;" />
+                <ui:Label tabindex="-1" text="&#10;Press Esc to return to the Control Room " parse-escape-sequences="true" display-tooltip-when-elided="true" style="-unity-text-align: middle-center; font-size: 16px; -unity-font-style: bold; color: rgb(255, 255, 255); white-space: normal; width: 237px; align-self: center;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
